@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import {
   GraduationCap,
   ShieldCheck,
@@ -89,13 +90,13 @@ export const PortalHubPage = () => {
           </div>
 
           <div className="pt-6 grid grid-cols-2 gap-3">
-            <a
-              href="/mahasiswa"
+            <Link
+              to="/mahasiswa"
               className="py-3 px-4 rounded-xl text-center text-xs sm:text-sm font-bold bg-blue-600 hover:bg-blue-500 text-white shadow-md transition-all flex items-center justify-center gap-1.5"
             >
               <span>Buka di Tab Ini</span>
               <ArrowRight className="w-4 h-4" />
-            </a>
+            </Link>
 
             <a
               href="/mahasiswa"
@@ -146,13 +147,13 @@ export const PortalHubPage = () => {
           </div>
 
           <div className="pt-6 grid grid-cols-2 gap-3">
-            <a
-              href="/admin"
+            <Link
+              to="/admin"
               className="py-3 px-4 rounded-xl text-center text-xs sm:text-sm font-bold bg-indigo-600 hover:bg-indigo-500 text-white shadow-md transition-all flex items-center justify-center gap-1.5"
             >
               <span>Buka di Tab Ini</span>
               <ArrowRight className="w-4 h-4" />
-            </a>
+            </Link>
 
             <a
               href="/admin"

@@ -44,6 +44,7 @@ Tujuan pengembangan prototipe SIMPKN adalah:
 
 ## 5. Target Pengguna
 
+<<<<<<< HEAD
 ### 5.1 Mahasiswa
 
 Mahasiswa merupakan pengguna utama yang telah memiliki pendaftaran PKN dengan status Diterima dan ingin mengajukan pembatalan.
@@ -214,3 +215,16 @@ Dokumen berikut digunakan sebagai acuan pengembangan prototipe:
 - `INTERACTION.md` – Detail alur dan perilaku interaksi.
 - `ACCEPTANCE.md` – Kriteria penerimaan dan pengujian fitur.
 - `AGENTS.md` – Instruksi untuk AI Coding Agent dalam mengembangkan aplikasi.
+=======
+## 🛡️ Keunggulan Arsitektur:
+- **Sesi Otentikasi Terpisah**: Login/Logout di Tab Mahasiswa tidak akan mempengaruhi Tab Admin, dan sebaliknya.
+- **Penyimpanan Terpusat (*Shared LocalStorage & Storage Events*)**: Sinkronisasi data berlangsung dalam hitungan milidetik antar tab.
+- **Bebas Data Dummy**: Data pendaftaran awal dimulai dari kondisi bersih (*clean slate*).
+- **Tombol Kosongkan Data (*Reset*)**: Terdapat tombol di bar atas pada kedua tab untuk mengosongkan kembali data ke kondisi nol kapan saja.
+
+---
+
+## 📜 Riwayat Perubahan (Changelog)
+Seluruh catatan versi, riwayat pembaruan, dan penambahan fitur didokumentasikan secara rinci pada berkas [CHANGELOG.md](file:///d:/KULIAH%20SEMESTER%207/Rekayasa%20Interaksi/EX%20PRD%20v1/CHANGELOG.md).
+
+>>>>>>> e95ef9e (add chagelog)

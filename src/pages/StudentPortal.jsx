@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   GraduationCap,
   LogOut,
@@ -143,9 +144,9 @@ export const StudentPortal = () => {
             </form>
 
             <div className="pt-2 text-center">
-              <a href="/" className="text-xs text-slate-500 hover:text-slate-800">
+              <Link to="/" className="text-xs text-slate-500 hover:text-slate-800">
                 ← Kembali ke Halaman Utama
-              </a>
+              </Link>
             </div>
           </div>
         </div>
