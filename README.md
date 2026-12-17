@@ -2,6 +2,8 @@
 
 **Product Requirements Document**
 
+Link Webiste : https://sistem-management-magang-ri.vercel.app/
+
 ## 1. Informasi Produk
 
 | Informasi | Keterangan |
